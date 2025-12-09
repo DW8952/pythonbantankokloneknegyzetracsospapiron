@@ -1,0 +1,2 @@
+# pythonbantankokloneknegyzetracsospapiron
+susu
