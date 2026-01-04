@@ -24,7 +24,8 @@ def render_debug(screen, player):
     text = (
         f"DEBUG\n"
         f"Egér: {mouse_pos}\n"
-        f"Player: X: {player.camX:.2f} Y: {player.camY:.2f}"
+        f"Player: X: {player.camX:.2f} Y: {player.camY:.2f}\n"
+        f"Seb: {player.speed:.2f}"
     )
 
     text_surface = DBG_FONT.render(text, False, (255, 255, 255))
